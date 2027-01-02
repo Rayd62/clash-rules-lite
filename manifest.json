@@ -1,0 +1,28 @@
+{
+  "generated_at": "2027-01-02T00:24:10Z",
+  "upstream": {
+    "repository": "Loyalsoldier/v2ray-rules-dat",
+    "release": "202701012203",
+    "geosite_sha256": "6f3a7d722ac6f4f4b61acc68184cde8c098566f9c9928f20dfd4e36414f4ab33",
+    "geoip_sha256": "3886f20a9b8bc0f3e0eddac56b400f6d2a8ea1b31a2537d59e9872ae7826070d"
+  },
+  "outputs": {
+    "geosite.dat": {
+      "bytes": 12819431,
+      "sha256": "22d6e54898311877450e17f58ce5b86023d79c2acedc2ee250747ddbe2db4d79",
+      "categories": 1582,
+      "custom_categories": {
+        "RAYD-DIRECT": 2,
+        "RAYD-PROXY": 19
+      }
+    },
+    "geoip.dat": {
+      "bytes": 16876350,
+      "sha256": "7dd8509af71e493ed0ea1109177c8ba16ac3ccadf4776b055c4a044df13390d9",
+      "categories": 262,
+      "custom_categories": {
+        "RAYD-APPLE": 10
+      }
+    }
+  }
+}
